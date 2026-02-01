@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+requests
+sentence-transformers
+google-generativeai
+python-multipart
+python-dotenv

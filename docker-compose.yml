@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  endee:
+    image: endeeio/endee-server:latest
+    container_name: endee-server
+    ports:
+      - "8080:8080"
+    volumes:
+      - endee-data:/data
+    environment:
+      - NDD_DATA_DIR=/data
+      - NDD_AUTH_TOKEN=${NDD_AUTH_TOKEN:-prism_secret_token}
+    restart: unless-stopped
+
+  api:
+    build: .
+    container_name: prism-api
+    ports:
+      - "8000:8000"
+    environment:
+      - ENDEE_URL=http://endee:8080
+      - ENDEE_TOKEN=${NDD_AUTH_TOKEN:-prism_secret_token}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    depends_on:
+      - endee
+    volumes:
+      - .:/app
+    command: uvicorn src.main:app --host 0.0.0.0 --port 8000 --reload
+
+volumes:
+  endee-data:

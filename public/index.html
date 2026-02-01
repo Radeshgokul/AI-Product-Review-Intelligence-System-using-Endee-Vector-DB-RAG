@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prism Insight | Endee-Powered RAG</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #10b981;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(to right, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(15, 23, 42, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 0.5rem;
+            color: var(--text);
+            font-family: inherit;
+            resize: vertical;
+            margin-bottom: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        button {
+            padding: 0.8rem 1.5rem;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        button:hover {
+            background: var(--primary-dark);
+            box-shadow: 0 0 15px rgba(99, 102, 241, 0.4);
+        }
+
+        .chat-container {
+            display: flex;
+            flex-direction: column;
+            height: 500px;
+        }
+
+        #chat-output {
+            flex-grow: 1;
+            overflow-y: auto;
+            margin-bottom: 1rem;
+            padding-right: 0.5rem;
+        }
+
+        .message {
+            margin-bottom: 1rem;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            animation: slideIn 0.3s ease-out;
+        }
+
+        .user-msg {
+            background: rgba(99, 102, 241, 0.1);
+            border-left: 4px solid var(--primary);
+        }
+
+        .ai-msg {
+            background: rgba(16, 185, 129, 0.1);
+            border-left: 4px solid var(--accent);
+        }
+
+        .status {
+            font-size: 0.8rem;
+            margin-bottom: 0.2rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--card-bg);
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary);
+        }
+
+        .loader {
+            display: none;
+            text-align: center;
+            padding: 1rem;
+            color: var(--primary);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Prism Insight</h1>
+            <p class="subtitle">Fast, Local-First RAG powered by Endee Vector Database</p>
+        </header>
+
+        <div class="grid">
+            <section class="card">
+                <h2>📥 Knowledge Ingestion</h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
+                    Add your text documents to the Endee index for semantic retrieval.
+                </p>
+                <textarea id="doc-input" rows="8" placeholder="Paste document text here..."></textarea>
+                <button onclick="indexText()">Index Document</button>
+                <div id="index-status" style="margin-top: 1rem; font-size: 0.9rem;"></div>
+            </section>
+
+            <section class="card">
+                <h2>💬 AI Assistant</h2>
+                <div class="chat-container">
+                    <div id="chat-output">
+                        <div class="message ai-msg">
+                            <div class="status">AI</div>
+                            Hello! I am your research assistant. Add some documents to my memory, and then ask me anything!
+                        </div>
+                    </div>
+                    <div id="loading" class="loader">AI is thinking...</div>
+                    <textarea id="query-input" rows="2" placeholder="Ask a question..."></textarea>
+                    <button onclick="askAI()">Search & Generate</button>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        async function indexText() {
+            const text = document.getElementById('doc-input').value;
+            if (!text) return;
+
+            const status = document.getElementById('index-status');
+            status.innerText = "Indexing...";
+            status.style.color = "var(--primary)";
+
+            try {
+                const response = await fetch('/api/index/text', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ text: text })
+                });
+                const data = await response.json();
+                status.innerText = "✅ " + data.message;
+                status.style.color = "var(--accent)";
+                document.getElementById('doc-input').value = '';
+            } catch (error) {
+                status.innerText = "❌ Error indexing document";
+                status.style.color = "#ef4444";
+            }
+        }
+
+        async function askAI() {
+            const prompt = document.getElementById('query-input').value;
+            if (!prompt) return;
+
+            const output = document.getElementById('chat-output');
+            const loader = document.getElementById('loading');
+            
+            // Add user message
+            output.innerHTML += `
+                <div class="message user-msg">
+                    <div class="status">You</div>
+                    ${prompt}
+                </div>
+            `;
+            output.scrollTop = output.scrollHeight;
+            document.getElementById('query-input').value = '';
+            loader.style.display = "block";
+
+            try {
+                const response = await fetch('/api/query', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ prompt: prompt, top_k: 3 })
+                });
+                const data = await response.json();
+                
+                loader.style.display = "none";
+                output.innerHTML += `
+                    <div class="message ai-msg">
+                        <div class="status">AI Assistant (via Endee)</div>
+                        ${data.answer}
+                    </div>
+                `;
+                output.scrollTop = output.scrollHeight;
+            } catch (error) {
+                loader.style.display = "none";
+                output.innerHTML += `<div class="message ai-msg" style="color: #ef4444">Error generating response.</div>`;
+            }
+        }
+    </script>
+</body>
+</html>

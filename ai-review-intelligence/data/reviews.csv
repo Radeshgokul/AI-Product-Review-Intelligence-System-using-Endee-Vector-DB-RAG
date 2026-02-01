@@ -1,0 +1,115 @@
+product_id,product_name,review_text,rating
+PROD001,Logitech MX Master 3 Wireless Mouse,"This wireless mouse is fantastic! Very responsive and comfortable to use. Battery life is excellent, lasting weeks on a single charge. The design is sleek and modern. Highly recommend!",5
+PROD001,Logitech MX Master 3 Wireless Mouse,"Good mouse overall, but the scroll wheel feels a bit loose. Otherwise, it works well for daily use. Price is reasonable for what you get.",4
+PROD001,Logitech MX Master 3 Wireless Mouse,"The mouse stopped working after 2 months. Customer service was unhelpful. Would not recommend buying this product.",2
+PROD001,Logitech MX Master 3 Wireless Mouse,"Great value for money. The wireless connection is stable, no lag issues. Perfect for office work and gaming. Love the ergonomic design!",5
+PROD001,Logitech MX Master 3 Wireless Mouse,"Average mouse. Nothing special about it. The buttons are okay but not as clicky as I'd like. It does the job but there are better options.",3
+PROD001,Logitech MX Master 3 Wireless Mouse,"Excellent build quality. The mouse feels premium and works flawlessly. Battery indicator is helpful. Best mouse I've owned in this price range.",5
+PROD001,Logitech MX Master 3 Wireless Mouse,"Had connectivity issues from day one. The mouse disconnects randomly. Very frustrating experience. Would avoid this product.",1
+PROD002,Sony WH-1000XM5 Noise Canceling Headphones,"Amazing wireless headphones! Sound quality is crystal clear with deep bass. Noise cancellation works perfectly. Battery lasts all day. Worth every penny!",5
+PROD002,Sony WH-1000XM5 Noise Canceling Headphones,"Good headphones but the ear cushions are too small for my ears. After an hour, they become uncomfortable. Sound quality is decent though.",3
+PROD002,Sony WH-1000XM5 Noise Canceling Headphones,"These headphones are a game changer! The Bluetooth connection is rock solid. The sound is amazing and the build quality feels premium. Highly satisfied!",5
+PROD002,Sony WH-1000XM5 Noise Canceling Headphones,"Overpriced for what you get. Sound quality is okay but not exceptional. Battery life is average. There are better options available at this price point.",2
+PROD002,Sony WH-1000XM5 Noise Canceling Headphones,"Perfect for workouts! They stay in place during runs and the sound quality is impressive. Sweat resistant feature is a bonus. Love them!",5
+PROD002,Sony WH-1000XM5 Noise Canceling Headphones,"The headphones broke after 3 months of normal use. The right earcup stopped working. Poor durability. Not worth the money.",1
+PROD002,Sony WH-1000XM5 Noise Canceling Headphones,"Comfortable to wear for long periods. Noise cancellation is effective. The only downside is the charging case is a bit bulky. Overall great product!",4
+PROD003,Corsair K70 RGB Mechanical Keyboard,"This mechanical keyboard is a dream to type on! The keys have perfect tactile feedback. RGB lighting looks amazing. Build quality is solid. Best keyboard purchase ever!",5
+PROD003,Corsair K70 RGB Mechanical Keyboard,"Keyboard is good but too loud for office use. The clicky switches might bother colleagues. For home use, it's perfect though. Quality is decent.",4
+PROD003,Corsair K70 RGB Mechanical Keyboard,"Not impressed. Keys feel mushy and the RGB software is buggy. Had to return it. There are much better mechanical keyboards available.",2
+PROD003,Corsair K70 RGB Mechanical Keyboard,"Excellent keyboard for gaming! Response time is instant, no input lag. The customizable RGB is fun. Wrist rest is comfortable. Highly recommend for gamers!",5
+PROD003,Corsair K70 RGB Mechanical Keyboard,"Average keyboard. The keys are okay but nothing special. Software is confusing to use. For the price, expected better quality.",3
+PROD003,Corsair K70 RGB Mechanical Keyboard,"Love the compact design! Perfect for small desks. Typing experience is smooth. The only issue is the USB cable is too short. Otherwise great!",4
+PROD003,Corsair K70 RGB Mechanical Keyboard,"Keys started double-typing after 6 months. Very annoying bug. Customer support was slow to respond. Would not buy again.",2
+PROD004,Anker USB-C Hub 7-in-1,"This USB-C hub is a lifesaver! All ports work perfectly. No overheating issues. Compact design fits easily in my bag. Essential for MacBook users!",5
+PROD004,Anker USB-C Hub 7-in-1,"Good hub but only 3 out of 5 ports work reliably. The HDMI port is finicky. For basic use, it's okay but not ideal for professional work.",3
+PROD004,Anker USB-C Hub 7-in-1,"Perfect solution for my laptop! All ports function as expected. The build quality feels durable. No complaints at all. Great value!",5
+PROD004,Anker USB-C Hub 7-in-1,"The hub overheats after 30 minutes of use. Had to unplug it multiple times. Very unreliable. Would not recommend for heavy use.",1
+PROD004,Anker USB-C Hub 7-in-1,"Works well for most tasks. The USB ports are fast. Only minor issue is the design could be more compact. Overall satisfied with purchase.",4
+PROD004,Anker USB-C Hub 7-in-1,"Cheap build quality. The ports feel loose and one USB port stopped working after a month. Poor durability. Look elsewhere.",2
+PROD005,Logitech C920 HD Pro Webcam,"This webcam delivers excellent video quality! The 1080p resolution is sharp and clear. Auto-focus works great. Perfect for video calls and streaming!",5
+PROD005,Logitech C920 HD Pro Webcam,"Good webcam for the price. Video quality is decent in good lighting but struggles in low light. The built-in microphone is average. Works for basic needs.",4
+PROD005,Logitech C920 HD Pro Webcam,"Amazing webcam! The image quality is professional-grade. Low light performance is impressive. Privacy shutter is a nice touch. Best webcam I've used!",5
+PROD005,Logitech C920 HD Pro Webcam,"Video quality is grainy even in good lighting. The autofocus is slow and unreliable. Not worth the money. Disappointed with the purchase.",2
+PROD005,Logitech C920 HD Pro Webcam,"Solid webcam with good features. The field of view is wide enough for group calls. Software is easy to use. Happy with this purchase!",4
+PROD005,Logitech C920 HD Pro Webcam,"Webcam stopped working after 2 weeks. Tried different computers and cables, nothing works. Defective product. Avoid this one.",1
+PROD005,Logitech C920 HD Pro Webcam,"Great value webcam! Video is clear and the microphone picks up sound well. Easy plug-and-play setup. Perfect for remote work!",5
+PROD006,Apple AirPods Pro 2nd Generation,"Best wireless earbuds I've ever owned! The noise cancellation is incredible. Sound quality is crisp and balanced. Battery life is excellent. Worth every penny!",5
+PROD006,Apple AirPods Pro 2nd Generation,"Good earbuds but they keep falling out of my ears during workouts. The fit isn't secure enough. Sound quality is decent though.",3
+PROD006,Apple AirPods Pro 2nd Generation,"Amazing product! The transparency mode is a game changer. Comfortable for long listening sessions. Seamless integration with iPhone. Highly recommend!",5
+PROD006,Apple AirPods Pro 2nd Generation,"Overpriced. Sound quality is good but not exceptional for the price. Battery drains faster than expected. There are better options available.",2
+PROD006,Apple AirPods Pro 2nd Generation,"Perfect for commuting! Noise cancellation blocks out all the train noise. The case is compact and charges quickly. Love the spatial audio feature!",5
+PROD006,Apple AirPods Pro 2nd Generation,"Left earbud stopped working after 4 months. Apple support was helpful but the replacement process took too long. Disappointed with durability.",2
+PROD007,Samsung 49-inch Ultrawide Monitor,"This monitor is absolutely stunning! The ultrawide display is perfect for multitasking. Colors are vibrant and accurate. Great for both work and gaming!",5
+PROD007,Samsung 49-inch Ultrawide Monitor,"Huge screen but takes up too much desk space. The curve is nice but took some getting used to. Picture quality is excellent though.",4
+PROD007,Samsung 49-inch Ultrawide Monitor,"Not worth the money. The resolution doesn't feel sharp enough for the size. Some backlight bleeding issues. Expected better quality at this price.",2
+PROD007,Samsung 49-inch Ultrawide Monitor,"Game changer for productivity! Can have multiple windows open side by side. The refresh rate is smooth. Perfect for video editing and coding!",5
+PROD007,Samsung 49-inch Ultrawide Monitor,"Good monitor but the stand is wobbly. Had to buy a separate mount. The ports are hard to access. Overall decent but has room for improvement.",3
+PROD007,Samsung 49-inch Ultrawide Monitor,"Excellent build quality. The display is crisp and the colors pop. Great for content creation. The only downside is it's quite heavy.",4
+PROD008,Microsoft Surface Laptop 5,"Beautiful laptop with premium build quality! The keyboard is comfortable to type on. Display is sharp and bright. Battery life is impressive. Perfect for work!",5
+PROD008,Microsoft Surface Laptop 5,"Good laptop but the ports are limited. Need adapters for everything. The trackpad is okay but not as smooth as MacBook. Overall decent machine.",3
+PROD008,Microsoft Surface Laptop 5,"Overpriced for the specs. Performance is okay but not great for demanding tasks. The screen is nice but the bezels are too thick. Expected more.",2
+PROD008,Microsoft Surface Laptop 5,"Love this laptop! The design is sleek and professional. Windows Hello face recognition works flawlessly. Great for business use and presentations!",5
+PROD008,Microsoft Surface Laptop 5,"Keyboard started having issues after 8 months. Some keys are unresponsive. Customer service was slow. Not as reliable as expected.",2
+PROD008,Microsoft Surface Laptop 5,"Solid laptop with good performance. The touchscreen is responsive. Build quality feels premium. Happy with the purchase overall!",4
+PROD009,Canon EOS R6 Camera,"Outstanding camera! The image quality is exceptional. Autofocus is fast and accurate. Great for both photography and videography. Worth the investment!",5
+PROD009,Canon EOS R6 Camera,"Excellent camera but the menu system is complex. Takes time to learn all the features. Battery life could be better. Image quality is top notch though.",4
+PROD009,Canon EOS R6 Camera,"Not impressed with the video quality. Overheating issues during long recording sessions. For photography it's great but video needs improvement.",2
+PROD009,Canon EOS R6 Camera,"Best camera I've ever owned! The low light performance is incredible. The stabilization works perfectly. Perfect for professional work and travel!",5
+PROD009,Canon EOS R6 Camera,"Good camera but expensive. The lens selection is limited compared to DSLR. Learning curve is steep for beginners. Overall quality is good.",3
+PROD009,Canon EOS R6 Camera,"Amazing image quality! The colors are vibrant and natural. The ergonomics are comfortable. Great upgrade from my old camera. Highly satisfied!",5
+PROD010,PlayStation 5 Console,"Incredible gaming console! The graphics are stunning and the loading times are super fast. The DualSense controller is a game changer. Best console I've owned!",5
+PROD010,PlayStation 5 Console,"Great console but it's huge! Takes up a lot of space. The fan can be loud during intense games. Game library is excellent though.",4
+PROD010,PlayStation 5 Console,"Overpriced and hard to find. The storage fills up quickly. Some games have performance issues. Not worth the hype in my opinion.",2
+PROD010,PlayStation 5 Console,"Amazing gaming experience! The haptic feedback on the controller is incredible. Ray tracing looks fantastic. Perfect for next-gen gaming!",5
+PROD010,PlayStation 5 Console,"Good console but the UI is confusing. Takes time to navigate. The backward compatibility is limited. Overall decent but has room for improvement.",3
+PROD010,PlayStation 5 Console,"Best investment for gaming! The performance is smooth and the graphics are breathtaking. The exclusive games are worth it alone. Highly recommend!",5
+PROD011,Nintendo Switch OLED,The screen is amazing! The colors are so vibrant compared to the original model. Battery life is solid. Perfect for handheld gaming.,5
+PROD011,Nintendo Switch OLED,"Good upgrade, but expensive if you already have a Switch. The kickstand is a huge improvement though. Joy-cons still feel a bit flimsy.",4
+PROD011,Nintendo Switch OLED,Joy-con drift started after just one week. Unacceptable for a premium console. Returning it immediately.,1
+PROD011,Nintendo Switch OLED,Absolute best way to play Zelda. The OLED display makes everything pop. Docking is easy and the new white color looks great.,5
+PROD011,Nintendo Switch OLED,Nice screen but no performance boost. Games still run at the same frame rate. Expected more for an 'OLED' edition.,3
+PROD012,Kindle Paperwhite,The best e-reader ever. The warm light feature is perfect for bedtime reading. Waterproofing is a great peace of mind for beach reading.,5
+PROD012,Kindle Paperwhite,Love the larger screen and faster page turns. The battery lasts for weeks. Easy to hold and very portable.,5
+PROD012,Kindle Paperwhite,"The interface is sometimes sluggish. Wish it had a physical page-turn button. Overall, it's a good device but lacks some physical controls.",3
+PROD012,Kindle Paperwhite,Excellent value for money. The high resolution makes text look like real paper. Syncs perfectly with my library. Highly recommended!,5
+PROD012,Kindle Paperwhite,Screen froze twice within the first month. Had to hard reset. Disappointed given the brand reputation.,2
+PROD013,GoPro HERO11 Black,Incredible stabilization! The video looks like it was shot on a gimbal. 5.3K video quality is breathtaking. A must-have for action sports.,5
+PROD013,GoPro HERO11 Black,Gets very hot during 4K recording. The battery drains fast. Quality is good but the thermal issues are annoying.,3
+PROD013,GoPro HERO11 Black,The new sensor is fantastic for social media posts. The vertical capture mode is super handy. Hypersmooth works like magic.,5
+PROD013,GoPro HERO11 Black,Software is buggy. It crashed several times while recording my surfing session. Lost some great footage. Frustrating experience.,2
+PROD013,GoPro HERO11 Black,"Solid build, completely waterproof as advertised. Voice control works well. Great for outdoor vlogging.",4
+PROD014,Dell XPS 13 Laptop,The design is stunning. Almost no bezels. Performance is snappy for office work and some light photo editing. Very lightweight and portable.,5
+PROD014,Dell XPS 13 Laptop,"Beautiful screen but the webcam quality is poor. Keyboard feels a bit shallow. battery life is average, not quite the 'all-day' promised.",3
+PROD014,Dell XPS 13 Laptop,"Fast, reliable, and looks premium. Handles multitasking with ease. The OLED display option is worth every penny.",5
+PROD014,Dell XPS 13 Laptop,"The laptop started thermal throttling under load. The fans are quite loud. For the price, expected better heat management.",2
+PROD014,Dell XPS 13 Laptop,Perfect size for travel. The build quality is top-notch. Windows 11 runs very smoothly on this hardware.,4
+PROD015,DJI Mini 3 Pro Drone,Remarkable drone for its size! The image quality is professional. Truly amazing that it stays under 249g. Very easy to fly.,5
+PROD015,DJI Mini 3 Pro Drone,"The range is not as good as the Mavic series. In windy conditions, it struggles a bit. But for casual shots, it's perfect.",4
+PROD015,DJI Mini 3 Pro Drone,Crashed on first flight due to sensor failure. DJI support was helpful but it was a scary experience. Be careful with obstacle avoidance.,2
+PROD015,DJI Mini 3 Pro Drone,The vertical shooting mode is a game changer for TikTok and Reels. The obstacle avoidance is surprisingly good for such a small drone.,5
+PROD015,DJI Mini 3 Pro Drone,Battery life is okay but buy the Fly More kit. You'll need those extra batteries. Carrying it is effortless.,4
+PROD016,Apple Watch Series 8,The health features are life-saving. The ECG and fall detection give me peace of mind. The display is bright and always-on.,5
+PROD016,Apple Watch Series 8,Not a big upgrade from Series 7. Battery life still only lasts about a day and a half. Sleep tracking is accurate though.,4
+PROD016,Apple Watch Series 8,"Screen scratched easily. Expected more durable glass for the price. Otherwise, the software is excellent and responsive.",3
+PROD016,Apple Watch Series 8,Seamless integration with my iPhone. Notifications are helpful and the fitness tracking is very motivating. Love the new color options.,5
+PROD016,Apple Watch Series 8,Overpriced for what it does. Most features are available on cheaper watches. Charging every night is a hassle.,2
+PROD017,Bose QuietComfort Earbuds II,The noise cancellation is literally the best in the market. Blocks out almost everything on the plane. Sound is rich and clear.,5
+PROD017,Bose QuietComfort Earbuds II,Great sound but the earbuds are a bit bulky. The case is also quite large compared to AirPods. Fit is secure though.,4
+PROD017,Bose QuietComfort Earbuds II,Bluetooth connection drops occasionally. Very annoying during calls. Expected better stability from Bose.,2
+PROD017,Bose QuietComfort Earbuds II,Very comfortable for long flights. The custom tune feature actually makes a difference. Battery life is solid.,5
+PROD017,Bose QuietComfort Earbuds II,Sound quality is good but the app is frustrating to use. Sometimes it won't connect to the earbuds even when they are in my ears.,3
+PROD018,NVIDIA GeForce RTX 4080,Monster performance! 4K gaming with Ray Tracing is smooth as butter. DLSS 3 is absolute magic. A bit expensive but worth it for enthusiasts.,5
+PROD018,NVIDIA GeForce RTX 4080,"The card is massive! Barely fit in my case. Power consumption is also high, needed a new PSU. But the FPS is incredible.",4
+PROD018,NVIDIA GeForce RTX 4080,Absurd price. Performance is great but NVIDIA is making it hard to justify these costs. Would only recommend if money is no object.,2
+PROD018,NVIDIA GeForce RTX 4080,Runs very cool and quiet for such a powerful card. Performance in Blender and DaVinci Resolve is top-tier. Great for professionals.,5
+PROD018,NVIDIA GeForce RTX 4080,"Had some driver issues initially, but now it's stable. The performance uplift from my 3070 is mind-blowing.",4
+PROD019,Razer DeathAdder V3 Pro,The lightest mouse I've ever used. The sensor is incredibly precise. Ergonomics are perfect for palm grip. Battery life is amazing.,5
+PROD019,Razer DeathAdder V3 Pro,Price is steep for a mouse. The build feels a bit plastic-y compared to the V2. But the performance is undeniably better.,4
+PROD019,Razer DeathAdder V3 Pro,Scroll wheel started squeaking after 2 weeks. Razer quality control strikes again. Had to RMA.,2
+PROD019,Razer DeathAdder V3 Pro,"Pro-grade mouse. The polling rate is insane. If you are serious about FPS gaming, this is the one to get.",5
+PROD019,Razer DeathAdder V3 Pro,"Great mouse, but wish it had more button customization options. Very stripped back 'pro' design.",3
+PROD020,Google Pixel 7 Pro,The camera is breathtaking! Best zoom and night shots on any phone. The software is clean and smart. Magic Eraser is super fun to use.,5
+PROD020,Google Pixel 7 Pro,"Battery life is a bit inconsistent. Some days it lasts all day, others it dies by evening. But the screen is gorgeous and the AI features are great.",4
+PROD020,Google Pixel 7 Pro,"Fingerprint sensor is still slow compared to Samsung. Phone gets warm during gaming. But for general use, it's very smooth.",3
+PROD020,Google Pixel 7 Pro,The tensor chip does some amazing AI work. Voice typing is so accurate. Design is unique and premium feeling. Love the hazel color.,5
+PROD020,Google Pixel 7 Pro,Network connectivity issues in low signal areas. Not as reliable as my old iPhone. Camera is the only reason to keep it.,2
